@@ -50,7 +50,7 @@ It transcribes the video's speech, optionally summarizes it, translates it into 
 - Supadata API key (or any video-to-text API).  
 - Google account with Google Docs access.  
 - Google Gemini (Vertex AI) integration in n8n.  
-- n8n Cloud or self-hosted instance.  
+- [n8n](https://n8n.partnerlinks.io/om1efg2qgvwi) Cloud or self-hosted account.  
 - Basic knowledge of webhook setup.  
 
 ---
